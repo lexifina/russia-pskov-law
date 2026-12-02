@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Pskov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:01 UTC, Pskov Oblast: Official Internet Portal of Legal Information (region60): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-02 05:52 UTC, Pskov Oblast: Official Internet Portal of Legal Information (region60): 10 addresses read; 5 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Pskov Oblast: Official Internet Portal of Legal Information (region60)](http://publication.pravo.gov.ru/documents/block/region60) | `zakony-<year>/` | daily | 2026-12-01 06:01 UTC | no change | watched |
+| [Pskov Oblast: Official Internet Portal of Legal Information (region60)](http://publication.pravo.gov.ru/documents/block/region60) | `zakony-<year>/` | daily | 2026-12-02 05:52 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 05:52](checks/2026-12.md#ru-pravo-pskov-20261202t055208z) | pravo-pskov | 10 | 5 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-pskov-law/compare/036d2a6e2b08...f4609e672d3b) |
 | [2026-12-01 06:00](checks/2026-12.md#ru-pravo-pskov-20261201t060038z) | pravo-pskov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:50](checks/2026-11.md#ru-pravo-pskov-20261130t055017z) | pravo-pskov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 05:51](checks/2026-11.md#ru-pravo-pskov-20261129t055112z) | pravo-pskov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
