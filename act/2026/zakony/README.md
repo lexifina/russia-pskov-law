@@ -1,6 +1,6 @@
 # Pskov Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 14 versions, from 2026-02-02 (latest in force: 2026-11-11) · <http://publication.pravo.gov.ru/documents/block/region60>
+Законы 2026 · 15 versions, from 2026-02-02 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region60>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -82,3 +82,8 @@
 | Закон № 2773-ОЗ | [2773-oz.md](2773-oz.md) | 1 | 2026-11-10 |
 | Закон № 2774-ОЗ | [2774-oz.md](2774-oz.md) | 1 | 2026-11-10 |
 | Закон № 2775-ОЗ | [2775-oz.md](2775-oz.md) | 1 | 2026-11-10 |
+| Закон № 2776-ОЗ | [2776-oz.md](2776-oz.md) | 1 | 2026-12-01 |
+| Закон № 2777-ОЗ | [2777-oz.md](2777-oz.md) | 1 | 2026-12-01 |
+| Закон № 2778-ОЗ | [2778-oz.md](2778-oz.md) | 1 | 2026-12-01 |
+| Закон № 2781-ОЗ | [2781-oz.md](2781-oz.md) | 1 | 2026-12-01 |
+| Закон № 2783-ОЗ | [2783-oz.md](2783-oz.md) | 1 | 2026-12-01 |
