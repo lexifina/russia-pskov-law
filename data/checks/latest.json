@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:17:17Z",
+ "generated": "2026-12-03T06:16:54Z",
  "latest": {
   "pravo-pskov|russia/pskov/acts": {
    "attempt": 1,
@@ -12,35 +12,35 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1271,
-    "current": 1266,
+    "checked": 1276,
+    "current": 1271,
     "gone": 0,
-    "held": 1266,
-    "newest_in_repo": "2026-11-11",
+    "held": 1271,
+    "newest_in_repo": "2026-12-01",
     "pending": 5,
-    "repo": 1266,
-    "source_in_scope": 1271
+    "repo": 1271,
+    "source_in_scope": 1276
    },
-   "check_id": "ru-pravo-pskov-20261202T055208Z",
+   "check_id": "ru-pravo-pskov-20261203T055011Z",
    "commits": {
     "count": 2,
-    "from": "036d2a6e2b0894d5eda207e6a9821a77107c81e7",
-    "to": "f4609e672d3b3b027e552120b2b3755f49b9ddef"
+    "from": "a79c813b51bd77567f6b23f506a3fdac157951e9",
+    "to": "dcb4f945583f2458dcbb2bbd7cd790fe6d173305"
    },
    "corpus": "russia/pskov/acts",
    "error": null,
-   "finished": "2026-12-02T05:52:55Z",
+   "finished": "2026-12-03T05:50:59Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region60: 1271 law-type documents listed (every page read); 1266 held here; 5 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "note": "publication.pravo.gov.ru, block region60: 1276 law-type documents listed (every page read); 1271 held here; 5 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
    "outcome": "changed",
    "published": {
     "added": [
-     "6000202612010001",
-     "6000202612010002",
-     "6000202612010003",
-     "6000202612010005",
-     "6000202612010006"
+     "6000202612020001",
+     "6000202612020002",
+     "6000202612020003",
+     "6000202612020004",
+     "6000202612020005"
     ],
     "changed": [],
     "removed": []
@@ -50,18 +50,18 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "6000202612010001",
-     "6000202612010002",
-     "6000202612010003",
-     "6000202612010005",
-     "6000202612010006"
+     "6000202612020001",
+     "6000202612020002",
+     "6000202612020003",
+     "6000202612020004",
+     "6000202612020005"
     ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1271 law-type documents in block region60; newest published 2026-12-01",
+   "snapshot": "1276 law-type documents in block region60; newest published 2026-12-02",
    "source": "pravo-pskov",
-   "started": "2026-12-02T05:52:08Z",
+   "started": "2026-12-03T05:50:11Z",
    "unexplained": 0,
    "update": {
     "append": {
@@ -73,7 +73,7 @@
      "new_acts": []
     },
     "parts": [
-     "95-watch-20261202-001.json"
+     "95-watch-20261203-001.json"
     ]
    },
    "verify": {
@@ -83,7 +83,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 244,
+    "versions_checked": 245,
     "versions_differ": 0
    }
   }
