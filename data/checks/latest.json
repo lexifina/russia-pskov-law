@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:16:54Z",
+ "generated": "2026-12-04T06:17:17Z",
  "latest": {
   "pravo-pskov|russia/pskov/acts": {
    "attempt": 1,
@@ -13,35 +13,25 @@
    },
    "census": {
     "checked": 1276,
-    "current": 1271,
+    "current": 1276,
     "gone": 0,
-    "held": 1271,
-    "newest_in_repo": "2026-12-01",
-    "pending": 5,
-    "repo": 1271,
+    "held": 1276,
+    "newest_in_repo": "2026-12-02",
+    "pending": 0,
+    "repo": 1276,
     "source_in_scope": 1276
    },
-   "check_id": "ru-pravo-pskov-20261203T055011Z",
-   "commits": {
-    "count": 2,
-    "from": "a79c813b51bd77567f6b23f506a3fdac157951e9",
-    "to": "dcb4f945583f2458dcbb2bbd7cd790fe6d173305"
-   },
+   "check_id": "ru-pravo-pskov-20261204T055133Z",
+   "commits": null,
    "corpus": "russia/pskov/acts",
    "error": null,
-   "finished": "2026-12-03T05:50:59Z",
+   "finished": "2026-12-04T05:52:07Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region60: 1276 law-type documents listed (every page read); 1271 held here; 5 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region60: 1276 law-type documents listed (every page read); 1276 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "6000202612020001",
-     "6000202612020002",
-     "6000202612020003",
-     "6000202612020004",
-     "6000202612020005"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -49,32 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "6000202612020001",
-     "6000202612020002",
-     "6000202612020003",
-     "6000202612020004",
-     "6000202612020005"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1276 law-type documents in block region60; newest published 2026-12-02",
    "source": "pravo-pskov",
-   "started": "2026-12-03T05:50:11Z",
+   "started": "2026-12-04T05:51:33Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261203-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
