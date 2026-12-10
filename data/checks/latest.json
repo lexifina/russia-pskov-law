@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:11:58Z",
+ "generated": "2026-12-10T01:07:47Z",
  "latest": {
   "pravo-pskov|russia/pskov/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1276,
     "source_in_scope": 1276
    },
-   "check_id": "ru-pravo-pskov-20261209T154732Z",
+   "check_id": "ru-pravo-pskov-20261210T003907Z",
    "commits": null,
    "corpus": "russia/pskov/acts",
    "error": null,
-   "finished": "2026-12-09T15:48:05Z",
+   "finished": "2026-12-10T00:39:56Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region60: 1276 law-type documents listed (every page read); 1276 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1276 law-type documents in block region60; newest published 2026-12-02",
    "source": "pravo-pskov",
-   "started": "2026-12-09T15:47:32Z",
+   "started": "2026-12-10T00:39:07Z",
    "unexplained": 0,
    "update": {
     "parts": []
