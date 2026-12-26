@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:11:19Z",
+ "generated": "2026-12-26T21:15:39Z",
  "latest": {
   "pravo-pskov|russia/pskov/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-pskov-20261222T150557Z",
+   "check_id": "ru-pravo-pskov-20261226T211038Z",
    "commits": null,
    "corpus": "russia/pskov/acts",
    "error": "RuntimeError: russia-pskov-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:05:59Z",
+   "finished": "2026-12-26T21:10:40Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-pskov",
-   "started": "2026-12-22T15:05:57Z",
+   "started": "2026-12-26T21:10:38Z",
    "unexplained": 0,
    "verify": null
   }
